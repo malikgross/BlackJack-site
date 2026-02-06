@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blackjack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="table">
+      <header class="table__header">
+        <div>
+          <p class="eyebrow">Casino Practice</p>
+          <h1>Blackjack</h1>
+        </div>
+        <div class="scoreboard">
+          <div class="score">
+            <span class="score__label">Player</span>
+            <span id="player-score" class="score__value">0</span>
+          </div>
+          <div class="score">
+            <span class="score__label">Dealer</span>
+            <span id="dealer-score" class="score__value">0</span>
+          </div>
+          <div class="score">
+            <span class="score__label">Wins</span>
+            <span id="wins" class="score__value">0</span>
+          </div>
+          <div class="score">
+            <span class="score__label">Balance</span>
+            <span id="balance" class="score__value">$1000</span>
+          </div>
+          <div class="score">
+            <span class="score__label">Bet</span>
+            <span id="bet" class="score__value">$0</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="table__arena">
+        <div class="hand" aria-label="Dealer hand">
+          <div class="hand__header">
+            <h2>Dealer</h2>
+            <span id="dealer-total" class="hand__total">?</span>
+          </div>
+          <div id="dealer-hand" class="hand__cards"></div>
+        </div>
+
+        <div class="hand" aria-label="Player hand">
+          <div class="hand__header">
+            <h2>You</h2>
+            <span id="player-total" class="hand__total">0</span>
+          </div>
+          <div id="player-hand" class="hand__cards"></div>
+        </div>
+      </section>
+
+      <section class="table__controls">
+        <div class="status" id="status">Press Deal to start.</div>
+        <div class="controls">
+          <button id="bet-10" class="btn">+10</button>
+          <button id="bet-50" class="btn">+50</button>
+          <button id="bet-100" class="btn">+100</button>
+          <button id="bet-clear" class="btn btn--ghost">Clear Bet</button>
+          <button id="deal" class="btn btn--primary">Deal</button>
+          <button id="hit" class="btn" disabled>Hit</button>
+          <button id="stand" class="btn" disabled>Stand</button>
+          <button id="reset" class="btn btn--ghost">Reset</button>
+        </div>
+      </section>
+
+      <footer class="table__footer">
+        <span>Rules: Dealer hits on 16 and stands on 17.</span>
+        <span id="deck-count">Deck: 52</span>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
